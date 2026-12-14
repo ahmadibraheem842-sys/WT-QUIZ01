@@ -1,19 +1,33 @@
-import { Link } from 'react-router-dom';
+
+import { Link, NavLink } from 'react-router-dom';
 
 export default function Navbar() {
   return (
-    <header>
-      <p>
-        <strong>CampusCare Student Support</strong>
-      </p>
-      <nav aria-label="Main navigation">
-        <Link to="/">Home</Link> |{' '}
-        <Link to="/about">About</Link> |{' '}
-        <Link to="/contact">Contact</Link> |{' '}
-        <Link to="/signin">Sign In</Link> |{' '}
-        <Link to="/signup">Sign Up</Link>
-      </nav>
-      <hr />
+    <header className="navbar">
+      <div className="nav-container">
+
+        <Link to="/" className="brand">
+          <span className="brand-icon">🎓</span>
+          <span>CampusCare</span>
+        </Link>
+
+        <nav className="nav-links" aria-label="Main navigation">
+          <NavLink to="/" end>Home</NavLink>
+          <NavLink to="/about">About</NavLink>
+          <NavLink to="/contact">Contact</NavLink>
+        </nav>
+
+        <div className="nav-actions">
+          <Link to="/signin" className="login-btn">
+            Sign In
+          </Link>
+
+          <Link to="/signup" className="signup-btn">
+            Get Started
+          </Link>
+        </div>
+
+      </div>
     </header>
   );
 }

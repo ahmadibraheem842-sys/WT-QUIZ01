@@ -1,3 +1,4 @@
+import './index.css';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Layout from './components/layouts/Layout';
 import About from './components/pages/About';
